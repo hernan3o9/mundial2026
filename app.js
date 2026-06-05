@@ -3,7 +3,7 @@
 // ================================================================
 // Backends: producción (datos reales) y prueba (planilla de testing).
 const BACKENDS = {
-  prod: 'https://script.google.com/macros/s/AKfycbwH2P8vh4skDPljP_IEh8dKYEfLXJoB1QOPExnt6cPh3QVezbklFcui6vpWMOQb6XrL/exec',
+  prod: 'https://script.google.com/macros/s/AKfycbwX75ll1fqJIpmG-Whhwz13RfTAh6PJTa9r_Cgb1XC3roooXMeeKVEY8BdRNR-i-JSarQ/exec',
   test: 'https://script.google.com/macros/s/acavaelcodigodelanuevaplanilladetest/exec',
 };
 // El backend de PRODUCCIÓN se usa SOLO en el dominio oficial. Cualquier otro lado
@@ -11,7 +11,7 @@ const BACKENDS = {
 const ES_PRODUCCION = (location.hostname === 'hernan3o9.github.io');
 const CONFIG = {
   SCRIPT_URL: ES_PRODUCCION ? BACKENDS.prod : BACKENDS.test,
-  ADMIN_PASS: 'sifon26',
+  ADMIN_PASS: 'palermo9',
 };
 
 // Fecha del inicio del Mundial (cierre por defecto si no se configura otra)
