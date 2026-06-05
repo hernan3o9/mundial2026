@@ -8,7 +8,7 @@ const BACKENDS = {
 };
 // El backend de PRODUCCIÓN se usa SOLO en el dominio oficial. Cualquier otro lado
 // (localhost, staging, etc.) usa el de PRUEBA → imposible ensuciar los datos reales.
-const ES_PRODUCCION = (location.hostname === 'fundacionforge.github.io');
+const ES_PRODUCCION = (location.hostname === 'hernan3o9.github.io');
 const CONFIG = {
   SCRIPT_URL: ES_PRODUCCION ? BACKENDS.prod : BACKENDS.test,
   ADMIN_PASS: 'sifon26',
